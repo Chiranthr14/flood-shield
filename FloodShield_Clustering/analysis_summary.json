@@ -1,0 +1,1183 @@
+{
+  "dataset_audit": {
+    "shape": {
+      "rows": 155,
+      "columns": 108
+    },
+    "dtype_counts": {
+      "float64": 99,
+      "str": 5,
+      "int64": 4
+    },
+    "columns_with_missing_count": 35,
+    "top_missing_columns": [
+      {
+        "column": "SeventhEighth Stream Length Ratio",
+        "missing_count": 155,
+        "missing_pct": 100.0
+      },
+      {
+        "column": "Eighthorder Streams Length",
+        "missing_count": 155,
+        "missing_pct": 100.0
+      },
+      {
+        "column": "No. of Eigthorder Streams",
+        "missing_count": 155,
+        "missing_pct": 100.0
+      },
+      {
+        "column": "SeventhEighth Bifurcation Ratio",
+        "missing_count": 155,
+        "missing_pct": 100.0
+      },
+      {
+        "column": "Eighthorder Streams Mean Length",
+        "missing_count": 155,
+        "missing_pct": 100.0
+      },
+      {
+        "column": "Seventhorder Streams Length",
+        "missing_count": 150,
+        "missing_pct": 96.77
+      },
+      {
+        "column": "SixthSeventh Stream Length Ratio",
+        "missing_count": 150,
+        "missing_pct": 96.77
+      },
+      {
+        "column": "Sixthseventh Bifurcation Ratio",
+        "missing_count": 150,
+        "missing_pct": 96.77
+      },
+      {
+        "column": "Seventhorder Streams Mean Length",
+        "missing_count": 150,
+        "missing_pct": 96.77
+      },
+      {
+        "column": "No. of Seventhorder Streams",
+        "missing_count": 150,
+        "missing_pct": 96.77
+      },
+      {
+        "column": "FifthSixth Stream Length Ratio",
+        "missing_count": 135,
+        "missing_pct": 87.1
+      },
+      {
+        "column": "Sixthorder Streams Mean Length",
+        "missing_count": 135,
+        "missing_pct": 87.1
+      },
+      {
+        "column": "Sixthorder Streams Length",
+        "missing_count": 135,
+        "missing_pct": 87.1
+      },
+      {
+        "column": "No. of Sixthorder Streams",
+        "missing_count": 135,
+        "missing_pct": 87.1
+      },
+      {
+        "column": "FifthSixth Bifurcation Ratio",
+        "missing_count": 135,
+        "missing_pct": 87.1
+      }
+    ],
+    "exact_duplicate_rows": 0,
+    "id_column": {
+      "name": "GaugeID",
+      "exists": true,
+      "unique_count": 155,
+      "missing_count": 0,
+      "duplicate_count": 0
+    },
+    "feature_audit": [
+      {
+        "feature": "Drainage Area",
+        "exists": true,
+        "dtype": "float64",
+        "non_null_count": 155,
+        "missing_count": 0,
+        "non_numeric_count": 0,
+        "unique_count": 150,
+        "zero_count": 0,
+        "negative_count": 0,
+        "usable": true,
+        "note": "Strongly skewed (skewness=3.98)"
+      },
+      {
+        "feature": "Catchment Relief",
+        "exists": true,
+        "dtype": "int64",
+        "non_null_count": 155,
+        "missing_count": 0,
+        "non_numeric_count": 0,
+        "unique_count": 142,
+        "zero_count": 0,
+        "negative_count": 0,
+        "usable": true,
+        "note": "Strongly skewed (skewness=3.45)"
+      },
+      {
+        "feature": "Drainage Density",
+        "exists": true,
+        "dtype": "float64",
+        "non_null_count": 155,
+        "missing_count": 0,
+        "non_numeric_count": 0,
+        "unique_count": 150,
+        "zero_count": 0,
+        "negative_count": 0,
+        "usable": true,
+        "note": "Very small raw magnitude (std=1.61e-05); likely m/m^2 units, requiring StandardScaler so it contributes fairly; Strongly skewed (skewness=-2.13)"
+      },
+      {
+        "feature": "Ruggedness Number",
+        "exists": true,
+        "dtype": "float64",
+        "non_null_count": 155,
+        "missing_count": 0,
+        "non_numeric_count": 0,
+        "unique_count": 150,
+        "zero_count": 0,
+        "negative_count": 0,
+        "usable": true,
+        "note": "Strongly skewed (skewness=3.31)"
+      },
+      {
+        "feature": "Annual Precipitation",
+        "exists": true,
+        "dtype": "float64",
+        "non_null_count": 155,
+        "missing_count": 0,
+        "non_numeric_count": 0,
+        "unique_count": 150,
+        "zero_count": 0,
+        "negative_count": 0,
+        "usable": true,
+        "note": "Strongly skewed (skewness=1.53)"
+      },
+      {
+        "feature": "Precipitation of Wettest Month",
+        "exists": true,
+        "dtype": "float64",
+        "non_null_count": 155,
+        "missing_count": 0,
+        "non_numeric_count": 0,
+        "unique_count": 150,
+        "zero_count": 0,
+        "negative_count": 0,
+        "usable": true,
+        "note": "Strongly skewed (skewness=1.89)"
+      },
+      {
+        "feature": "Population Density",
+        "exists": true,
+        "dtype": "float64",
+        "non_null_count": 155,
+        "missing_count": 0,
+        "non_numeric_count": 0,
+        "unique_count": 150,
+        "zero_count": 0,
+        "negative_count": 0,
+        "usable": true,
+        "note": "Strongly skewed (skewness=2.70)"
+      },
+      {
+        "feature": "Urban percentage",
+        "exists": true,
+        "dtype": "float64",
+        "non_null_count": 155,
+        "missing_count": 0,
+        "non_numeric_count": 0,
+        "unique_count": 148,
+        "zero_count": 2,
+        "negative_count": 0,
+        "usable": true,
+        "note": "Clean numeric feature"
+      }
+    ]
+  },
+  "selected_features": [
+    "Drainage Area",
+    "Catchment Relief",
+    "Drainage Density",
+    "Ruggedness Number",
+    "Annual Precipitation",
+    "Precipitation of Wettest Month",
+    "Population Density",
+    "Urban percentage"
+  ],
+  "rn_identity_note": "Mean ratio Ruggedness/(Relief * Drainage Density) = 1.000000 (std=0.000062), confirming Ruggedness Number is mathematically coupled to Catchment Relief and Drainage Density.",
+  "high_correlation_pairs": [
+    {
+      "feature_1": "Catchment Relief",
+      "feature_2": "Ruggedness Number",
+      "pearson_r": 0.9929
+    },
+    {
+      "feature_1": "Annual Precipitation",
+      "feature_2": "Precipitation of Wettest Month",
+      "pearson_r": 0.9466
+    }
+  ],
+  "stats_summary": {
+    "Drainage Area": {
+      "count": 155.0,
+      "missing": 0,
+      "mean": 22622.252429445,
+      "std": 51405.8432629907,
+      "min": 24.7110157,
+      "5%": 173.60288086,
+      "25%": 994.72665425,
+      "50%": 4400.070313,
+      "75%": 17152.098635,
+      "95%": 98271.7648359993,
+      "max": 305683.8125,
+      "skewness": 3.9788666331,
+      "kurtosis": 16.8872821935
+    },
+    "Catchment Relief": {
+      "count": 155.0,
+      "missing": 0,
+      "mean": 1319.535483871,
+      "std": 1237.7011381989,
+      "min": 4.0,
+      "5%": 321.4,
+      "25%": 770.0,
+      "50%": 1006.0,
+      "75%": 1493.5,
+      "95%": 2478.8,
+      "max": 7735.0,
+      "skewness": 3.453403586,
+      "kurtosis": 13.6910768984
+    },
+    "Drainage Density": {
+      "count": 155.0,
+      "missing": 0,
+      "mean": 0.0001575446,
+      "std": 1.60547e-05,
+      "min": 7.33e-05,
+      "5%": 0.000136379,
+      "25%": 0.0001536895,
+      "50%": 0.000160378,
+      "75%": 0.0001639485,
+      "95%": 0.0001769161,
+      "max": 0.000192187,
+      "skewness": -2.1263910169,
+      "kurtosis": 9.0045862276
+    },
+    "Ruggedness Number": {
+      "count": 155.0,
+      "missing": 0,
+      "mean": 0.2093242355,
+      "std": 0.1987078623,
+      "min": 0.000541393,
+      "5%": 0.0521304865,
+      "25%": 0.120409973,
+      "50%": 0.158570796,
+      "75%": 0.2372540385,
+      "95%": 0.4001834419,
+      "max": 1.218192577,
+      "skewness": 3.3121367364,
+      "kurtosis": 12.3314008005
+    },
+    "Annual Precipitation": {
+      "count": 155.0,
+      "missing": 0,
+      "mean": 1794.3405322129,
+      "std": 1116.3955435925,
+      "min": 588.617322,
+      "5%": 778.19462,
+      "25%": 988.660168,
+      "50%": 1364.905549,
+      "75%": 2252.622569,
+      "95%": 4000.0684302,
+      "max": 6177.069164,
+      "skewness": 1.5255092532,
+      "kurtosis": 2.1885977828
+    },
+    "Precipitation of Wettest Month": {
+      "count": 155.0,
+      "missing": 0,
+      "mean": 532.6039751161,
+      "std": 427.3790225963,
+      "min": 132.218871,
+      "5%": 174.4355906,
+      "25%": 276.765302,
+      "50%": 342.483466,
+      "75%": 669.9937585,
+      "95%": 1515.7270803,
+      "max": 2212.072046,
+      "skewness": 1.8909989549,
+      "kurtosis": 3.1822079399
+    },
+    "Population Density": {
+      "count": 155.0,
+      "missing": 0,
+      "mean": 399.9546039226,
+      "std": 299.3652734174,
+      "min": 20.618854,
+      "5%": 123.1284089,
+      "25%": 228.0368645,
+      "50%": 322.538945,
+      "75%": 467.1703045,
+      "95%": 939.3617197,
+      "max": 1913.898914,
+      "skewness": 2.6987079392,
+      "kurtosis": 9.8999195654
+    },
+    "Urban percentage": {
+      "count": 155.0,
+      "missing": 0,
+      "mean": 16.81589198,
+      "std": 13.602204435,
+      "min": 0.0,
+      "5%": 2.1802064211,
+      "25%": 6.5390117605,
+      "50%": 12.64367816,
+      "75%": 23.79077676,
+      "95%": 42.26073014,
+      "max": 64.70588235,
+      "skewness": 1.2404384689,
+      "kurtosis": 1.2155230636
+    }
+  },
+  "outliers_iqr": [
+    {
+      "feature": "Drainage Area",
+      "q1": 994.72665425,
+      "q3": 17152.098635,
+      "iqr": 16157.37198075,
+      "lower_fence": -23241.331316875,
+      "upper_fence": 41388.156606125,
+      "outliers_low": 0,
+      "outliers_high": 24,
+      "total_iqr_outliers": 24,
+      "pct_iqr_outliers": 15.48,
+      "z_gt_3_count": 5
+    },
+    {
+      "feature": "Catchment Relief",
+      "q1": 770.0,
+      "q3": 1493.5,
+      "iqr": 723.5,
+      "lower_fence": -315.25,
+      "upper_fence": 2578.75,
+      "outliers_low": 0,
+      "outliers_high": 7,
+      "total_iqr_outliers": 7,
+      "pct_iqr_outliers": 4.52,
+      "z_gt_3_count": 5
+    },
+    {
+      "feature": "Drainage Density",
+      "q1": 0.0001536895,
+      "q3": 0.0001639485,
+      "iqr": 1.0259e-05,
+      "lower_fence": 0.000138301,
+      "upper_fence": 0.000179337,
+      "outliers_low": 10,
+      "outliers_high": 6,
+      "total_iqr_outliers": 16,
+      "pct_iqr_outliers": 10.32,
+      "z_gt_3_count": 4
+    },
+    {
+      "feature": "Ruggedness Number",
+      "q1": 0.120409973,
+      "q3": 0.2372540385,
+      "iqr": 0.1168440655,
+      "lower_fence": -0.0548561252,
+      "upper_fence": 0.4125201368,
+      "outliers_low": 0,
+      "outliers_high": 7,
+      "total_iqr_outliers": 7,
+      "pct_iqr_outliers": 4.52,
+      "z_gt_3_count": 7
+    },
+    {
+      "feature": "Annual Precipitation",
+      "q1": 988.660168,
+      "q3": 2252.622569,
+      "iqr": 1263.962401,
+      "lower_fence": -907.2834335,
+      "upper_fence": 4148.5661705,
+      "outliers_low": 0,
+      "outliers_high": 6,
+      "total_iqr_outliers": 6,
+      "pct_iqr_outliers": 3.87,
+      "z_gt_3_count": 3
+    },
+    {
+      "feature": "Precipitation of Wettest Month",
+      "q1": 276.765302,
+      "q3": 669.9937585,
+      "iqr": 393.2284565,
+      "lower_fence": -313.07738275,
+      "upper_fence": 1259.83644325,
+      "outliers_low": 0,
+      "outliers_high": 14,
+      "total_iqr_outliers": 14,
+      "pct_iqr_outliers": 9.03,
+      "z_gt_3_count": 3
+    },
+    {
+      "feature": "Population Density",
+      "q1": 228.0368645,
+      "q3": 467.1703045,
+      "iqr": 239.13344,
+      "lower_fence": -130.6632955,
+      "upper_fence": 825.8704645,
+      "outliers_low": 0,
+      "outliers_high": 12,
+      "total_iqr_outliers": 12,
+      "pct_iqr_outliers": 7.74,
+      "z_gt_3_count": 3
+    },
+    {
+      "feature": "Urban percentage",
+      "q1": 6.5390117605,
+      "q3": 23.79077676,
+      "iqr": 17.2517649995,
+      "lower_fence": -19.3386357388,
+      "upper_fence": 49.6684242593,
+      "outliers_low": 0,
+      "outliers_high": 3,
+      "total_iqr_outliers": 3,
+      "pct_iqr_outliers": 1.94,
+      "z_gt_3_count": 2
+    }
+  ],
+  "kmeans_metrics": [
+    {
+      "k": 2,
+      "inertia": 989.9335802908,
+      "silhouette": 0.3551551058,
+      "davies_bouldin": 1.5485453285,
+      "calinski_harabasz": 38.6492215006,
+      "min_cluster_size": 32,
+      "max_cluster_size": 123,
+      "stability_ari_mean": 0.5324842587,
+      "stability_ari_std": 0.2689485209,
+      "n_iter": 4
+    },
+    {
+      "k": 3,
+      "inertia": 756.833755386,
+      "silhouette": 0.3624245866,
+      "davies_bouldin": 0.9879161433,
+      "calinski_harabasz": 48.5187590132,
+      "min_cluster_size": 7,
+      "max_cluster_size": 121,
+      "stability_ari_mean": 0.837933478,
+      "stability_ari_std": 0.1999409698,
+      "n_iter": 10
+    },
+    {
+      "k": 4,
+      "inertia": 586.6101552516,
+      "silhouette": 0.362060218,
+      "davies_bouldin": 1.0089757717,
+      "calinski_harabasz": 56.0632790924,
+      "min_cluster_size": 7,
+      "max_cluster_size": 92,
+      "stability_ari_mean": 0.8951513659,
+      "stability_ari_std": 0.0543843998,
+      "n_iter": 6
+    },
+    {
+      "k": 5,
+      "inertia": 474.5993040831,
+      "silhouette": 0.4003347359,
+      "davies_bouldin": 0.8462639411,
+      "calinski_harabasz": 60.4773876614,
+      "min_cluster_size": 5,
+      "max_cluster_size": 95,
+      "stability_ari_mean": 0.8817353226,
+      "stability_ari_std": 0.0851503657,
+      "n_iter": 7
+    },
+    {
+      "k": 6,
+      "inertia": 393.5168756913,
+      "silhouette": 0.4161953768,
+      "davies_bouldin": 0.8107385661,
+      "calinski_harabasz": 64.1019449549,
+      "min_cluster_size": 5,
+      "max_cluster_size": 92,
+      "stability_ari_mean": 0.8771721198,
+      "stability_ari_std": 0.1023781358,
+      "n_iter": 5
+    },
+    {
+      "k": 7,
+      "inertia": 349.6914456018,
+      "silhouette": 0.384648465,
+      "davies_bouldin": 0.831577037,
+      "calinski_harabasz": 62.8009195479,
+      "min_cluster_size": 3,
+      "max_cluster_size": 83,
+      "stability_ari_mean": 0.7451598454,
+      "stability_ari_std": 0.1565821781,
+      "n_iter": 8
+    },
+    {
+      "k": 8,
+      "inertia": 309.8327712334,
+      "silhouette": 0.2792740366,
+      "davies_bouldin": 0.9988925756,
+      "calinski_harabasz": 63.0453380588,
+      "min_cluster_size": 3,
+      "max_cluster_size": 47,
+      "stability_ari_mean": 0.7137822733,
+      "stability_ari_std": 0.1595868397,
+      "n_iter": 8
+    },
+    {
+      "k": 9,
+      "inertia": 278.9130041264,
+      "silhouette": 0.291808665,
+      "davies_bouldin": 0.8927567726,
+      "calinski_harabasz": 62.8864105122,
+      "min_cluster_size": 2,
+      "max_cluster_size": 47,
+      "stability_ari_mean": 0.7384669856,
+      "stability_ari_std": 0.1098002376,
+      "n_iter": 8
+    },
+    {
+      "k": 10,
+      "inertia": 254.2327239919,
+      "silhouette": 0.2759238866,
+      "davies_bouldin": 0.9608244602,
+      "calinski_harabasz": 62.4695588518,
+      "min_cluster_size": 2,
+      "max_cluster_size": 45,
+      "stability_ari_mean": 0.7656374096,
+      "stability_ari_std": 0.1284734131,
+      "n_iter": 7
+    }
+  ],
+  "selected_k": 6,
+  "k_selection_rationale": "k=6 achieved Silhouette=0.4162 (best overall), Davies-Bouldin=0.8107 (lowest/best overall), Calinski-Harabasz=64.10 (highest/best overall), Inertia=393.52, and subsample stability ARI=0.8772 (\u00b10.1024).",
+  "pca_explained_variance_pct": {
+    "pc1": 26.72,
+    "pc2": 26.25,
+    "total": 52.97
+  },
+  "dbscan_grid": [
+    {
+      "eps": 0.8,
+      "min_samples": 3,
+      "n_clusters": 8,
+      "n_noise": 68,
+      "noise_pct": 43.87,
+      "n_clustered": 87,
+      "silhouette_non_noise": 0.288445382,
+      "ari_vs_kmeans_non_noise": 0.5762764781
+    },
+    {
+      "eps": 1.0,
+      "min_samples": 3,
+      "n_clusters": 8,
+      "n_noise": 36,
+      "noise_pct": 23.23,
+      "n_clustered": 119,
+      "silhouette_non_noise": 0.2989011382,
+      "ari_vs_kmeans_non_noise": 0.8331212781
+    },
+    {
+      "eps": 1.2,
+      "min_samples": 3,
+      "n_clusters": 6,
+      "n_noise": 28,
+      "noise_pct": 18.06,
+      "n_clustered": 127,
+      "silhouette_non_noise": 0.2653833116,
+      "ari_vs_kmeans_non_noise": 0.595003441
+    },
+    {
+      "eps": 1.4,
+      "min_samples": 3,
+      "n_clusters": 4,
+      "n_noise": 20,
+      "noise_pct": 12.9,
+      "n_clustered": 135,
+      "silhouette_non_noise": 0.2428379787,
+      "ari_vs_kmeans_non_noise": 0.2704977371
+    },
+    {
+      "eps": 1.5,
+      "min_samples": 3,
+      "n_clusters": 3,
+      "n_noise": 20,
+      "noise_pct": 12.9,
+      "n_clustered": 135,
+      "silhouette_non_noise": 0.5226898656,
+      "ari_vs_kmeans_non_noise": 0.2123300699
+    },
+    {
+      "eps": 1.6,
+      "min_samples": 3,
+      "n_clusters": 3,
+      "n_noise": 19,
+      "noise_pct": 12.26,
+      "n_clustered": 136,
+      "silhouette_non_noise": 0.5207972076,
+      "ari_vs_kmeans_non_noise": 0.2069945254
+    },
+    {
+      "eps": 1.8,
+      "min_samples": 3,
+      "n_clusters": 2,
+      "n_noise": 11,
+      "noise_pct": 7.1,
+      "n_clustered": 144,
+      "silhouette_non_noise": 0.5958896994,
+      "ari_vs_kmeans_non_noise": 0.1087504232
+    },
+    {
+      "eps": 2.0,
+      "min_samples": 3,
+      "n_clusters": 2,
+      "n_noise": 9,
+      "noise_pct": 5.81,
+      "n_clustered": 146,
+      "silhouette_non_noise": 0.5922381225,
+      "ari_vs_kmeans_non_noise": 0.1067423705
+    },
+    {
+      "eps": 2.2,
+      "min_samples": 3,
+      "n_clusters": 3,
+      "n_noise": 6,
+      "noise_pct": 3.87,
+      "n_clustered": 149,
+      "silhouette_non_noise": 0.4308260665,
+      "ari_vs_kmeans_non_noise": 0.156907622
+    },
+    {
+      "eps": 2.5,
+      "min_samples": 3,
+      "n_clusters": 2,
+      "n_noise": 5,
+      "noise_pct": 3.23,
+      "n_clustered": 150,
+      "silhouette_non_noise": 0.5796710167,
+      "ari_vs_kmeans_non_noise": 0.0951543939
+    },
+    {
+      "eps": 0.8,
+      "min_samples": 4,
+      "n_clusters": 5,
+      "n_noise": 80,
+      "noise_pct": 51.61,
+      "n_clustered": 75,
+      "silhouette_non_noise": 0.3720361054,
+      "ari_vs_kmeans_non_noise": 0.8182302778
+    },
+    {
+      "eps": 1.0,
+      "min_samples": 4,
+      "n_clusters": 5,
+      "n_noise": 50,
+      "noise_pct": 32.26,
+      "n_clustered": 105,
+      "silhouette_non_noise": 0.3035942149,
+      "ari_vs_kmeans_non_noise": 0.8681445405
+    },
+    {
+      "eps": 1.2,
+      "min_samples": 4,
+      "n_clusters": 3,
+      "n_noise": 39,
+      "noise_pct": 25.16,
+      "n_clustered": 116,
+      "silhouette_non_noise": 0.3355881104,
+      "ari_vs_kmeans_non_noise": 0.5465605345
+    },
+    {
+      "eps": 1.4,
+      "min_samples": 4,
+      "n_clusters": 2,
+      "n_noise": 28,
+      "noise_pct": 18.06,
+      "n_clustered": 127,
+      "silhouette_non_noise": 0.5255248682,
+      "ari_vs_kmeans_non_noise": 0.1721334293
+    },
+    {
+      "eps": 1.5,
+      "min_samples": 4,
+      "n_clusters": 2,
+      "n_noise": 26,
+      "noise_pct": 16.77,
+      "n_clustered": 129,
+      "silhouette_non_noise": 0.5222032664,
+      "ari_vs_kmeans_non_noise": 0.161545197
+    },
+    {
+      "eps": 1.6,
+      "min_samples": 4,
+      "n_clusters": 2,
+      "n_noise": 23,
+      "noise_pct": 14.84,
+      "n_clustered": 132,
+      "silhouette_non_noise": 0.5173878999,
+      "ari_vs_kmeans_non_noise": 0.1478993786
+    },
+    {
+      "eps": 1.8,
+      "min_samples": 4,
+      "n_clusters": 2,
+      "n_noise": 12,
+      "noise_pct": 7.74,
+      "n_clustered": 143,
+      "silhouette_non_noise": 0.5844302089,
+      "ari_vs_kmeans_non_noise": 0.0900025161
+    },
+    {
+      "eps": 2.0,
+      "min_samples": 4,
+      "n_clusters": 2,
+      "n_noise": 9,
+      "noise_pct": 5.81,
+      "n_clustered": 146,
+      "silhouette_non_noise": 0.5922381225,
+      "ari_vs_kmeans_non_noise": 0.1067423705
+    },
+    {
+      "eps": 2.2,
+      "min_samples": 4,
+      "n_clusters": 2,
+      "n_noise": 9,
+      "noise_pct": 5.81,
+      "n_clustered": 146,
+      "silhouette_non_noise": 0.5922381225,
+      "ari_vs_kmeans_non_noise": 0.1067423705
+    },
+    {
+      "eps": 2.5,
+      "min_samples": 4,
+      "n_clusters": 2,
+      "n_noise": 6,
+      "noise_pct": 3.87,
+      "n_clustered": 149,
+      "silhouette_non_noise": 0.5840659624,
+      "ari_vs_kmeans_non_noise": 0.0978212454
+    },
+    {
+      "eps": 0.8,
+      "min_samples": 5,
+      "n_clusters": 2,
+      "n_noise": 92,
+      "noise_pct": 59.35,
+      "n_clustered": 63,
+      "silhouette_non_noise": 0.4992806563,
+      "ari_vs_kmeans_non_noise": 1.0
+    },
+    {
+      "eps": 1.0,
+      "min_samples": 5,
+      "n_clusters": 3,
+      "n_noise": 65,
+      "noise_pct": 41.94,
+      "n_clustered": 90,
+      "silhouette_non_noise": 0.458940005,
+      "ari_vs_kmeans_non_noise": 1.0
+    },
+    {
+      "eps": 1.2,
+      "min_samples": 5,
+      "n_clusters": 2,
+      "n_noise": 44,
+      "noise_pct": 28.39,
+      "n_clustered": 111,
+      "silhouette_non_noise": 0.3221229301,
+      "ari_vs_kmeans_non_noise": 0.4827185689
+    },
+    {
+      "eps": 1.4,
+      "min_samples": 5,
+      "n_clusters": 2,
+      "n_noise": 28,
+      "noise_pct": 18.06,
+      "n_clustered": 127,
+      "silhouette_non_noise": 0.5255248682,
+      "ari_vs_kmeans_non_noise": 0.1721334293
+    },
+    {
+      "eps": 1.5,
+      "min_samples": 5,
+      "n_clusters": 2,
+      "n_noise": 26,
+      "noise_pct": 16.77,
+      "n_clustered": 129,
+      "silhouette_non_noise": 0.5222032664,
+      "ari_vs_kmeans_non_noise": 0.161545197
+    },
+    {
+      "eps": 1.6,
+      "min_samples": 5,
+      "n_clusters": 2,
+      "n_noise": 23,
+      "noise_pct": 14.84,
+      "n_clustered": 132,
+      "silhouette_non_noise": 0.5173878999,
+      "ari_vs_kmeans_non_noise": 0.1478993786
+    },
+    {
+      "eps": 1.8,
+      "min_samples": 5,
+      "n_clusters": 1,
+      "n_noise": 17,
+      "noise_pct": 10.97,
+      "n_clustered": 138,
+      "silhouette_non_noise": null,
+      "ari_vs_kmeans_non_noise": null
+    },
+    {
+      "eps": 2.0,
+      "min_samples": 5,
+      "n_clusters": 2,
+      "n_noise": 9,
+      "noise_pct": 5.81,
+      "n_clustered": 146,
+      "silhouette_non_noise": 0.5922381225,
+      "ari_vs_kmeans_non_noise": 0.1067423705
+    },
+    {
+      "eps": 2.2,
+      "min_samples": 5,
+      "n_clusters": 2,
+      "n_noise": 9,
+      "noise_pct": 5.81,
+      "n_clustered": 146,
+      "silhouette_non_noise": 0.5922381225,
+      "ari_vs_kmeans_non_noise": 0.1067423705
+    },
+    {
+      "eps": 2.5,
+      "min_samples": 5,
+      "n_clusters": 2,
+      "n_noise": 8,
+      "noise_pct": 5.16,
+      "n_clustered": 147,
+      "silhouette_non_noise": 0.5904698249,
+      "ari_vs_kmeans_non_noise": 0.103604379
+    },
+    {
+      "eps": 0.8,
+      "min_samples": 6,
+      "n_clusters": 1,
+      "n_noise": 98,
+      "noise_pct": 63.23,
+      "n_clustered": 57,
+      "silhouette_non_noise": null,
+      "ari_vs_kmeans_non_noise": null
+    },
+    {
+      "eps": 1.0,
+      "min_samples": 6,
+      "n_clusters": 3,
+      "n_noise": 72,
+      "noise_pct": 46.45,
+      "n_clustered": 83,
+      "silhouette_non_noise": 0.4860161186,
+      "ari_vs_kmeans_non_noise": 1.0
+    },
+    {
+      "eps": 1.2,
+      "min_samples": 6,
+      "n_clusters": 2,
+      "n_noise": 46,
+      "noise_pct": 29.68,
+      "n_clustered": 109,
+      "silhouette_non_noise": 0.3356420994,
+      "ari_vs_kmeans_non_noise": 0.5237301121
+    },
+    {
+      "eps": 1.4,
+      "min_samples": 6,
+      "n_clusters": 1,
+      "n_noise": 36,
+      "noise_pct": 23.23,
+      "n_clustered": 119,
+      "silhouette_non_noise": null,
+      "ari_vs_kmeans_non_noise": null
+    },
+    {
+      "eps": 1.5,
+      "min_samples": 6,
+      "n_clusters": 1,
+      "n_noise": 33,
+      "noise_pct": 21.29,
+      "n_clustered": 122,
+      "silhouette_non_noise": null,
+      "ari_vs_kmeans_non_noise": null
+    },
+    {
+      "eps": 1.6,
+      "min_samples": 6,
+      "n_clusters": 1,
+      "n_noise": 30,
+      "noise_pct": 19.35,
+      "n_clustered": 125,
+      "silhouette_non_noise": null,
+      "ari_vs_kmeans_non_noise": null
+    },
+    {
+      "eps": 1.8,
+      "min_samples": 6,
+      "n_clusters": 1,
+      "n_noise": 18,
+      "noise_pct": 11.61,
+      "n_clustered": 137,
+      "silhouette_non_noise": null,
+      "ari_vs_kmeans_non_noise": null
+    },
+    {
+      "eps": 2.0,
+      "min_samples": 6,
+      "n_clusters": 1,
+      "n_noise": 15,
+      "noise_pct": 9.68,
+      "n_clustered": 140,
+      "silhouette_non_noise": null,
+      "ari_vs_kmeans_non_noise": null
+    },
+    {
+      "eps": 2.2,
+      "min_samples": 6,
+      "n_clusters": 1,
+      "n_noise": 14,
+      "noise_pct": 9.03,
+      "n_clustered": 141,
+      "silhouette_non_noise": null,
+      "ari_vs_kmeans_non_noise": null
+    },
+    {
+      "eps": 2.5,
+      "min_samples": 6,
+      "n_clusters": 1,
+      "n_noise": 13,
+      "noise_pct": 8.39,
+      "n_clustered": 142,
+      "silhouette_non_noise": null,
+      "ari_vs_kmeans_non_noise": null
+    }
+  ],
+  "selected_dbscan": {
+    "eps": 1.8,
+    "min_samples": 3,
+    "n_clusters": 2,
+    "n_noise": 11,
+    "noise_pct": 7.1,
+    "n_clustered": 144,
+    "silhouette_non_noise": 0.5958896993837949,
+    "ari_vs_kmeans_non_noise": 0.10875042320115222
+  },
+  "kmeans_dbscan_crosstab": {
+    "-1": {
+      "0": 1,
+      "1": 2,
+      "2": 0,
+      "3": 3,
+      "4": 5,
+      "5": 0
+    },
+    "0": {
+      "0": 91,
+      "1": 0,
+      "2": 20,
+      "3": 23,
+      "4": 0,
+      "5": 5
+    },
+    "1": {
+      "0": 0,
+      "1": 5,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    }
+  },
+  "cluster_mean_profile": {
+    "0": {
+      "catchment_count": 92,
+      "pct_of_total": 59.35,
+      "Drainage Area": 21413.2542884978,
+      "Catchment Relief": 1106.3586956522,
+      "Drainage Density": 0.0001614656,
+      "Ruggedness Number": 0.1782522835,
+      "Annual Precipitation": 1317.1871585,
+      "Precipitation of Wettest Month": 360.9952881413,
+      "Population Density": 315.02094275,
+      "Urban percentage": 13.2705826951
+    },
+    "1": {
+      "catchment_count": 7,
+      "pct_of_total": 4.52,
+      "Drainage Area": 6477.754708,
+      "Catchment Relief": 6262.4285714286,
+      "Drainage Density": 0.0001651831,
+      "Ruggedness Number": 1.0152270623,
+      "Annual Precipitation": 2098.458702,
+      "Precipitation of Wettest Month": 513.4988321429,
+      "Population Density": 218.1129002857,
+      "Urban percentage": 15.3607273056
+    },
+    "2": {
+      "catchment_count": 20,
+      "pct_of_total": 12.9,
+      "Drainage Area": 974.584840443,
+      "Catchment Relief": 1072.15,
+      "Drainage Density": 0.0001513078,
+      "Ruggedness Number": 0.1628409718,
+      "Annual Precipitation": 4002.30531765,
+      "Precipitation of Wettest Month": 1492.49518185,
+      "Population Density": 288.7408967,
+      "Urban percentage": 7.1534572399
+    },
+    "3": {
+      "catchment_count": 26,
+      "pct_of_total": 16.77,
+      "Drainage Area": 4839.6897890346,
+      "Catchment Relief": 1005.3076923077,
+      "Drainage Density": 0.0001579918,
+      "Ruggedness Number": 0.1588256106,
+      "Annual Precipitation": 1837.0839183462,
+      "Precipitation of Wettest Month": 465.3633976154,
+      "Population Density": 829.5078230769,
+      "Urban percentage": 40.6419223631
+    },
+    "4": {
+      "catchment_count": 5,
+      "pct_of_total": 3.23,
+      "Drainage Area": 97.979148484,
+      "Catchment Relief": 861.6,
+      "Drainage Density": 9.26768e-05,
+      "Ruggedness Number": 0.0830594784,
+      "Annual Precipitation": 1823.0263946,
+      "Precipitation of Wettest Month": 455.8506278,
+      "Population Density": 584.1942612,
+      "Urban percentage": 8.5850730446
+    },
+    "5": {
+      "catchment_count": 5,
+      "pct_of_total": 3.23,
+      "Drainage Area": 269054.3844,
+      "Catchment Relief": 1403.4,
+      "Drainage Density": 0.000162192,
+      "Ruggedness Number": 0.227574858,
+      "Annual Precipitation": 1065.3865588,
+      "Precipitation of Wettest Month": 303.790539,
+      "Population Density": 244.2507866,
+      "Urban percentage": 7.0720132698
+    }
+  },
+  "cluster_median_profile": {
+    "0": {
+      "catchment_count": 92,
+      "Drainage Area": 8551.1762695,
+      "Catchment Relief": 918.0,
+      "Drainage Density": 0.0001609615,
+      "Ruggedness Number": 0.1605886595,
+      "Annual Precipitation": 1132.7330435,
+      "Precipitation of Wettest Month": 317.14423,
+      "Population Density": 309.130372,
+      "Urban percentage": 11.780933045
+    },
+    "1": {
+      "catchment_count": 7,
+      "Drainage Area": 4924.346191,
+      "Catchment Relief": 6466.0,
+      "Drainage Density": 0.000157491,
+      "Ruggedness Number": 0.982839584,
+      "Annual Precipitation": 1852.812347,
+      "Precipitation of Wettest Month": 452.249229,
+      "Population Density": 216.218417,
+      "Urban percentage": 13.78028634
+    },
+    "2": {
+      "catchment_count": 20,
+      "Drainage Area": 663.664978,
+      "Catchment Relief": 986.0,
+      "Drainage Density": 0.000152795,
+      "Ruggedness Number": 0.1531169565,
+      "Annual Precipitation": 3802.4201245,
+      "Precipitation of Wettest Month": 1437.0035995,
+      "Population Density": 192.002628,
+      "Urban percentage": 6.052047326
+    },
+    "3": {
+      "catchment_count": 26,
+      "Drainage Area": 2153.0826415,
+      "Catchment Relief": 932.0,
+      "Drainage Density": 0.0001618555,
+      "Ruggedness Number": 0.1436301175,
+      "Annual Precipitation": 1505.5148635,
+      "Precipitation of Wettest Month": 335.5952025,
+      "Population Density": 722.63754,
+      "Urban percentage": 41.796275225
+    },
+    "4": {
+      "catchment_count": 5,
+      "Drainage Area": 73.23088074,
+      "Catchment Relief": 820.0,
+      "Drainage Density": 9.45e-05,
+      "Ruggedness Number": 0.078423738,
+      "Annual Precipitation": 1807.336634,
+      "Precipitation of Wettest Month": 499.45614,
+      "Population Density": 326.584982,
+      "Urban percentage": 4.098360656
+    },
+    "5": {
+      "catchment_count": 5,
+      "Drainage Area": 277813.9063,
+      "Catchment Relief": 1334.0,
+      "Drainage Density": 0.000162588,
+      "Ruggedness Number": 0.216892451,
+      "Annual Precipitation": 1103.570165,
+      "Precipitation of Wettest Month": 314.840316,
+      "Population Density": 234.166174,
+      "Urban percentage": 6.675582805
+    }
+  },
+  "imputer_medians": {
+    "Drainage Area": 4400.070313,
+    "Catchment Relief": 1006.0,
+    "Drainage Density": 0.000160378,
+    "Ruggedness Number": 0.158570796,
+    "Annual Precipitation": 1364.905549,
+    "Precipitation of Wettest Month": 342.483466,
+    "Population Density": 322.538945,
+    "Urban percentage": 12.64367816
+  },
+  "scaler_mean": {
+    "Drainage Area": 22622.25242944503,
+    "Catchment Relief": 1319.5354838709677,
+    "Drainage Density": 0.0001575445612903226,
+    "Ruggedness Number": 0.20932423553548388,
+    "Annual Precipitation": 1794.3405322129036,
+    "Precipitation of Wettest Month": 532.6039751161289,
+    "Population Density": 399.9546039225807,
+    "Urban percentage": 16.815891979987097
+  },
+  "scaler_scale": {
+    "Drainage Area": 51239.749635710235,
+    "Catchment Relief": 1233.702093372832,
+    "Drainage Density": 1.600280096172033e-05,
+    "Ruggedness Number": 0.19806583193918056,
+    "Annual Precipitation": 1112.7884403228056,
+    "Precipitation of Wettest Month": 425.998149769791,
+    "Population Density": 298.39801637062374,
+    "Urban percentage": 13.558255355902817
+  }
+}
