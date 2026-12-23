@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+       Flood     0.6979    0.7332    0.7151       416
+Severe Flood     0.6349    0.5938    0.6137       325
+
+    accuracy                         0.6721       741
+   macro avg     0.6664    0.6635    0.6644       741
+weighted avg     0.6703    0.6721    0.6706       741

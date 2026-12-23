@@ -1,0 +1,45 @@
+{
+  "run_id": "final_test_v1",
+  "timestamp_utc": "2026-12-23T05:02:39.298820+00:00",
+  "python_version": "3.15.1",
+  "library_versions": {
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "joblib": "1.6.0"
+  },
+  "test_set": {
+    "years": "2014-2019",
+    "rows": 741,
+    "flood_count": 416,
+    "severe_count": 325,
+    "severe_pct": 43.86,
+    "checksum": 5935234993590719004,
+    "single_pass": true,
+    "threshold_fixed": 0.5,
+    "hyperparameter_or_threshold_tuning_on_test": false,
+    "post_test_model_selection_performed": false
+  },
+  "frozen_primary_model": "primary_et_a1_geomorph_inc (Extra Trees, A1_geomorph_inc, t=0.50)",
+  "frozen_secondary_model": "secondary_rf_a1_geomorph_cum (Random Forest, A1_geomorph_cum, t=0.50)",
+  "frozen_secondary_baselines": [
+    "baseline_lr_a0_inc (Logistic Regression, A0_inc, t=0.50)",
+    "baseline_lr_a1_inc (Logistic Regression, A1_inc, t=0.50)"
+  ],
+  "diagnostic_only_models": [
+    "diag_et_a2_inc_spatial",
+    "diag_lr_a3_modern_snapshot",
+    "diag_lr_a4_shortcut_thresholds",
+    "diag_et_a4_shortcut_thresholds"
+  ],
+  "limitations_and_disclosures": [
+    "Year 2020 (55 events) excluded from primary rainfall-based benchmark due to truncated zero rainfall (55/55 T1d=0, 54/55 T1d-T10d=0).",
+    "Boundary-crossing events purged: INDOFLOODS-gauge-872-8 (Train->Val) and INDOFLOODS-gauge-679-59 (Val->Test).",
+    "Missing Danger Level (97 total; 7 in Test) and WL==DL (64 in Test, all 2018-2019, 100% Severe by definition) retained in main Test evaluation and reported separately.",
+    "Duplicate physical stations retained and flagged; Nanipalsan gauge-294-1 provisional dedup preference for gauge-208 is NOT independently verified; Katwa has 0 overlapping events in Test (3 in gauge-1100 only).",
+    "Population Density (2010 snapshot), Land cover (2015 snapshot), and Urban percentage (2015 snapshot) excluded from Primary/Secondary/Baselines; included only in diagnostic A3/A4.",
+    "Annual Precipitation and KoppenGeiger Climate Type exact averaging windows not verified locally (excluded from Primary A1_geomorph_inc and Secondary A1_geomorph_cum).",
+    "Chronological validation/test measures future-year performance (mix of seen & unseen gauges). CanonStation5 GroupKFold (<=2013) measures unseen physical-station generalization and MUST NOT be interpreted as future-year forecasting.",
+    "Cumulative Validation evaluations across Steps 2 + 2.5 totaled 288 prior to this single final Test pass."
+  ]
+}
