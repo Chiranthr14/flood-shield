@@ -15,6 +15,7 @@ IMPORTANT:
 from __future__ import annotations
 
 import hashlib
+import math
 from pathlib import Path
 from typing import Dict, List, Mapping, Optional, Sequence, Union
 
@@ -120,7 +121,7 @@ def cum_to_inc_rainfall(cumulative: Mapping[str, float]) -> Dict[str, float]:
 def _collect_row_warnings(row: pd.Series) -> List[str]:
     warnings: List[str] = []
     rain_vals = pd.to_numeric(row[RAIN_FEATURES], errors="coerce")
-    if rain_vals.notna().any() and float(rain_vals.fillna(0.0).sum()) == 0.0:
+    if rain_vals.notna().any() and math.isclose(float(rain_vals.fillna(0.0).sum()), 0.0, abs_tol=1e-9):
         warnings.append(
             "All supplied antecedent rainfall values (d1-d10) sum to 0.0; "
             "verify rainfall feed is not truncated/missing (cf. INDOFLOODS 2020 cutoff)."
