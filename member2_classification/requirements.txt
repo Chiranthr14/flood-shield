@@ -1,0 +1,19 @@
+# Member 2 — Flood Severity Classification runtime dependencies
+#
+# Verified training & serialization environment:
+#   Python: 3.15.1
+#   Primary model: member2_classification/models/step2_5_v1/A1_geomorph_inc_extra_trees.joblib
+#   Primary model SHA-256: 8c7c8c2ada86f3092c26a53173f0b2957a141febbba09a60bfd5b320dadabdfa
+#
+# Compatibility notes:
+#   - joblib-serialized scikit-learn pipelines are NOT guaranteed to deserialize
+#     safely across different minor versions of scikit-learn, numpy, or Python.
+#   - Install these pinned versions into the serving environment (e.g. backend/.venv)
+#     and verify deserialization + smoke tests before live deployment.
+#   - Note: fastapi, uvicorn, and pydantic are managed separately by Member 4's backend/.
+
+scikit-learn==1.10.0
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+joblib==1.6.0
