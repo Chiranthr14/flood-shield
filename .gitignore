@@ -8,3 +8,7 @@ __pycache__/
 dist/
 .DS_Store
 member2_classification/data/*.csv
+
+# Member 1 large/raw files
+member1_regression/datasets/*.csv
+member1_regression/models/rise_rf_model.joblib

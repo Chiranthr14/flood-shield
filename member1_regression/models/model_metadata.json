@@ -1,0 +1,177 @@
+{
+  "project": "FloodShield",
+  "component": "Member 1 - Regression (Peak Flood Level Prediction)",
+  "advisory": "Academic decision-support prototype only. Not an official flood warning system.",
+  "created_at_utc": "2026-12-23T04:50:23.213034+00:00",
+  "dataset": "INDOFLOODS (4 linked CSV tables: events, precipitation, catchment, metadata)",
+  "target": "Peak Flood Level (m)",
+  "validation": {
+    "primary_strategy": "Chronological 80/20 split sorted by Start Date",
+    "train_rows": 3519,
+    "train_date_range": [
+      "1965-07-21",
+      "2013-06-26"
+    ],
+    "train_unique_gauges": 101,
+    "test_rows": 880,
+    "test_date_range": [
+      "2013-06-27",
+      "2020-09-24"
+    ],
+    "test_unique_gauges": 132,
+    "unseen_gauges_in_test": 49
+  },
+  "chronological_direct_results": [
+    {
+      "Model": "Linear Regression",
+      "Split": "Chronological",
+      "MAE (m)": 1.537066,
+      "RMSE (m)": 2.708254,
+      "R2 Score": 0.999859
+    },
+    {
+      "Model": "Decision Tree Regressor",
+      "Split": "Chronological",
+      "MAE (m)": 8.308795,
+      "RMSE (m)": 46.972512,
+      "R2 Score": 0.957619
+    },
+    {
+      "Model": "Random Forest Regressor",
+      "Split": "Chronological",
+      "MAE (m)": 7.467452,
+      "RMSE (m)": 49.360886,
+      "R2 Score": 0.9532
+    }
+  ],
+  "random_direct_results_reference": [
+    {
+      "Model": "Linear Regression",
+      "Split": "Random",
+      "MAE (m)": 1.207734,
+      "RMSE (m)": 1.910247,
+      "R2 Score": 0.999908
+    },
+    {
+      "Model": "Random Forest Regressor",
+      "Split": "Random",
+      "MAE (m)": 1.241338,
+      "RMSE (m)": 3.268854,
+      "R2 Score": 0.999732
+    },
+    {
+      "Model": "Decision Tree Regressor",
+      "Split": "Random",
+      "MAE (m)": 1.541472,
+      "RMSE (m)": 3.963125,
+      "R2 Score": 0.999606
+    }
+  ],
+  "chronological_rise_results": [
+    {
+      "Model": "Linear Regression",
+      "Rise R2": -0.0504,
+      "Reconstructed Peak MAE (m)": 1.537068,
+      "Reconstructed Peak RMSE (m)": 2.708255
+    },
+    {
+      "Model": "Random Forest Regressor",
+      "Rise R2": -0.23255,
+      "Reconstructed Peak MAE (m)": 1.634884,
+      "Reconstructed Peak RMSE (m)": 2.933692
+    },
+    {
+      "Model": "Decision Tree Regressor",
+      "Rise R2": -0.58063,
+      "Reconstructed Peak MAE (m)": 1.723302,
+      "Reconstructed Peak RMSE (m)": 3.322212
+    }
+  ],
+  "best_direct_model": {
+    "file": "regression_model.joblib",
+    "algorithm": "Linear Regression",
+    "metrics_chronological": {
+      "mae_m": 1.5371,
+      "rmse_m": 2.7083,
+      "r2_score": 0.999859
+    },
+    "usage": "predicted_peak_m = model.predict(X_df[features])"
+  },
+  "bonus_rise_model": {
+    "file": "rise_rf_model.joblib",
+    "algorithm": "Random Forest Regressor (target: Peak Flood Level - Warning Level)",
+    "metrics_chronological": {
+      "rise_r2": -0.2326,
+      "reconstructed_peak_mae_m": 1.6349,
+      "reconstructed_peak_rmse_m": 2.9337
+    },
+    "usage": "predicted_peak_m = warning_level + model.predict(X_df[features])"
+  },
+  "data_cleaning": {
+    "raw_rows": 4548,
+    "clean_rows": 4399,
+    "removed_anomalies": 149,
+    "danger_level_imputation_gap_m": 1.08,
+    "anomaly_filter": "Peak Flood Level - Warning Level in [-5, 20] m"
+  },
+  "features": [
+    "T1d",
+    "T2d",
+    "T3d",
+    "T4d",
+    "T5d",
+    "T6d",
+    "T7d",
+    "T8d",
+    "T9d",
+    "T10d",
+    "Month",
+    "Warning Level",
+    "Danger Level",
+    "Latitude",
+    "Longitude",
+    "Catchment Area",
+    "Stream Order",
+    "Drainage Area",
+    "Catchment Relief",
+    "Form Factor",
+    "Relief Ratio",
+    "Elongation Ratio",
+    "Circularity Ratio",
+    "Drainage Density",
+    "Annual Precipitation",
+    "Precipitation Seasonality",
+    "Urban percentage",
+    "Population Density"
+  ],
+  "sample_input": {
+    "T1d": 61.526,
+    "T2d": 110.2559,
+    "T3d": 123.5404,
+    "T4d": 132.3418,
+    "T5d": 135.5854,
+    "T6d": 136.429,
+    "T7d": 137.4771,
+    "T8d": 147.7097,
+    "T9d": 155.0268,
+    "T10d": 164.2288,
+    "Month": 6.0,
+    "Warning Level": 218.0,
+    "Danger Level": 220.98,
+    "Latitude": 21.2994,
+    "Longitude": 76.235,
+    "Catchment Area": 8926.9814,
+    "Stream Order": 4.0,
+    "Drainage Area": 8926.9814,
+    "Catchment Relief": 864.0,
+    "Form Factor": 0.1905,
+    "Relief Ratio": 0.004,
+    "Elongation Ratio": 0.0,
+    "Circularity Ratio": 0.2859,
+    "Drainage Density": 0.0002,
+    "Annual Precipitation": 1161.8527,
+    "Precipitation Seasonality": 134.2949,
+    "Urban percentage": 2.4353,
+    "Population Density": 130.3954
+  }
+}
